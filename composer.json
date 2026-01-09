@@ -1,5 +1,6 @@
 {
     "name": "xentixar/file-watcher",
+    "description": "A php library that watches the files and folders and call a callback bound with it.",
     "type": "library",
     "license": "MIT",
     "autoload": {
@@ -10,7 +11,8 @@
     "authors": [
         {
             "name": "xentixar",
-            "email": "xentixar@gmail.com"
+            "email": "xentixar@gmail.com",
+            "role": "Software Engineer"
         }
     ],
     "require": {}
